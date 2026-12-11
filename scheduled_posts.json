@@ -5421,11 +5421,15 @@
     "text": "お久しぶりの近況報告｜よーこさんとまた一緒に、メルカリとAIと研修修了\n\nメルカリでの新しい挑戦と、AI研修の修了が同時にやってきました。仕事が忙しいときこそ、学びが励みになるんです！\nhttps://kawasakitomokata.life/archives/15207\n\n#メルカリ #AI研修 #キャリア",
     "title": "お久しぶりの近況報告｜よーこさんとまた一緒に、メルカリとAIと研修修了",
     "url": "https://kawasakitomokata.life/archives/15207",
-    "sent": false,
+    "sent": true,
     "platforms": [
       "threads"
     ],
-    "image_url": "https://kawasakitomokata.life/wp-content/uploads/2026/12/261127TK036669-2.jpg"
+    "image_url": "https://kawasakitomokata.life/wp-content/uploads/2026/12/261127TK036669-2.jpg",
+    "sent_at": "2026-12-11T10:14:22.583313+09:00",
+    "results": {
+      "threads": true
+    }
   },
   {
     "send_at": "2026-12-11T12:00:00+09:00",
