@@ -5437,10 +5437,14 @@
     "text": "お久しぶりの近況報告｜よーこさんとまた一緒に、メルカリとAIと研修修了\n\n離婚後も続くヨーコさんとの交流が、また一緒に暮らす形で実現。日常の何気ない瞬間が、心に温かさをくれます。\nhttps://kawasakitomokata.life/archives/15207\n\n#再スタート #日常 #共感",
     "title": "お久しぶりの近況報告｜よーこさんとまた一緒に、メルカリとAIと研修修了",
     "url": "https://kawasakitomokata.life/archives/15207",
-    "sent": false,
+    "sent": true,
     "platforms": [
       "threads"
     ],
-    "image_url": "https://kawasakitomokata.life/wp-content/uploads/2026/12/261127TK036663-2.jpg"
+    "image_url": "https://kawasakitomokata.life/wp-content/uploads/2026/12/261127TK036663-2.jpg",
+    "sent_at": "2026-12-11T23:52:12.747307+09:00",
+    "results": {
+      "threads": true
+    }
   }
 ]
